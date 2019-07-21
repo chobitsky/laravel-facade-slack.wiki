@@ -1,0 +1,1 @@
+`php composer.phar require laravel/slack-notification-channel`
